@@ -1,0 +1,6 @@
+brand,items,brand_rate,product_id,sub_category,product_items,product_rate,issue,proposed_fix,owner,status
+Ulatra,510,37.1,P00642,Dresses,267,47.6,Size wrong both ways (49 of 127 returns),"Measure every size, correct the size chart",Ulatra quality team,Proposed
+Lumti,289,36.7,P00183,Trousers,145,42.1,"Size and quality (19 returns each, of 61)","Check stitching and fabric, measure sizes",Lumti quality team,Proposed
+Ulaon,232,34.9,P01016,Jeans,74,44.6,No clear main reason yet (33 returns),Inspect sample pieces to find the cause,Ulaon quality team,Proposed
+Qorex,359,34.5,P01174,Shirts,139,41.7,Too small is the top reason (16 of 58 returns),"Measure sizes, add a ""runs small"" note if confirmed",Catalogue team,Proposed
+Aarva,311,34.4,P00446,Trousers,59,42.4,Too few returns to be sure (25),Watch for 4 more weeks before acting,Returns analyst,Proposed

@@ -41,7 +41,7 @@ Clicking a brand shows its products and return reasons. For dress P00642, I chec
 | On-time deliveries only | 39.8% | 19.5% |
 | 40-50% discount only | 48.0% | 20.3% |
 
-The rate stayed about twice as high both times, so the dress itself is the likely problem. The [brand evidence pack](Brand%20Evidence%20Pack%20-%20Ulatra%20P00642.pdf) covers the likely cause and recommended actions on one page.
+The rate stayed about twice as high both times, so the dress itself is the likely problem. The [brand evidence pack](Brand%20Evidence%20Pack%20-%20Ulatra%20P00642.pdf) covers the likely cause and recommended actions on one page. The [action tracker](brand_action_tracker.csv) lists the next step for each of the five brands with the highest return rates.
 
 ## Data cleaning
 
@@ -62,6 +62,7 @@ The rate stayed about twice as high both times, so the dress itself is the likel
 | `returns_spike_project.ipynb` | Cleaning, SQL analysis, spike detection and testing |
 | `anomaly_log.csv` | All 13 strong spikes, with late delivery and deep discount shares |
 | `Brand Evidence Pack - Ulatra P00642.pdf` | One-page case for the brand |
+| `brand_action_tracker.csv` | Top 5 brands: worst product, issue, proposed fix, owner and status |
 | `Dashboard_overview.png` | Dashboard page 1 |
 | `Dashboard_brands.png`, `Dashboard_ulatra.png` | Dashboard page 2, before and after selecting a brand |
 
